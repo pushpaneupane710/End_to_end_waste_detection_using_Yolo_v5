@@ -15,9 +15,9 @@ list_of_files=[
     f"{project_name}/components/data_ingestion.py",
     f"{project_name}/components/data_validation.py",
     f"{project_name}/components/model_trainer.py",
-    f"{project_name}/constants/__init__.py",
-    f"{project_name}/constants/training_pipeline/__init__.py",
-    f"{project_name}/constants/application.py",
+    f"{project_name}/constant/__init__.py",
+    f"{project_name}/constant/training_pipeline/__init__.py",
+    f"{project_name}/constant/application.py",
     f"{project_name}/entity/config_entity.py",
     f"{project_name}/entity/artifacts_entity.py",
     f"{project_name}/exception/__init__.py",
@@ -26,12 +26,12 @@ list_of_files=[
     f"{project_name}/pipeline/training_pipeline.py",
     f"{project_name}/utils/__init__.py",
     f"{project_name}/utils/main_utils.py",
+    "research/trials.py",
     "templates/index.html",
     "app.py",
     "Dockerfile",
     "requirements.txt",
-    "setup.py",
-    "tests.py",
+    "setup.py"
     # if you want to add more files, just add here in the list and run the code, it will create those files for you.
 ]
 
