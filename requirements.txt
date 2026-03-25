@@ -1,7 +1,7 @@
 dill==0.3.5.1
 from-root==1.0.2
 notebook==7.0.0a7
-gdown
+gdown # keep data in google drive, download with gdown
 flask-cors
 flask
 
@@ -56,5 +56,10 @@ setuptools>=65.5.1 # Snyk vulnerability fix
 # albumentations>=1.0.3
 # pycocotools>=2.0.6  # COCO mAP
 
+ 
+-e .  # this line looks for setup.py file and install the local package, it will look for constructor file in the folder, if it finds it, it will install that folder as local package, so we can import that package anywhere in our project, this is how we can use local package in our project, we can import that package in any file in our project and use the functions and classes defined in that package, this is how we can use local package in our project, we can import that package in any file in our project and use the functions and classes defined in that package, this is how we can use local package in our project, we can import that package in any file in our project and use the functions and classes defined in that package, this is how we can use local package in our project, we can import that package in any file in our project and use the functions and classes defined in that package, this is how we can use local package in our project, we can import that package in any file in our project and use the functions and classes defined in that package, this is how we can use local package in our project, we can import that package in any file in our project and use the functions and classes defined in that package, this is how we can use local package in our project, we can import that package in any file in our project and use the functions and classes defined in that package, this is how we can use local package in our project, we can import that package in any file in our project and use the functions and classes defined in that package, this is how we can use local package in our project, we can import that package in any file in our project and use the functions and classes defined in that package
 
--e .
+#=====================================================
+#name of environment
+#conda create -n waste python=3.10 -y
+#pip install -r requirements.txt
