@@ -63,3 +63,7 @@ setuptools>=65.5.1 # Snyk vulnerability fix
 #name of environment
 #conda create -n waste python=3.10 -y
 #pip install -r requirements.txt
+
+
+#pip install labelImg
+# labelImg #a gui of labelimg will appear on screen 

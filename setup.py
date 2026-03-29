@@ -1,7 +1,7 @@
 from setuptools import find_packages, setup
 
 setup(
-    name = 'WasteDetection',
+    name = 'wasteDetection',
     version= '0.0.0',
     author= 'Pushpa Neupane',
     author_email= 'pushpaneupane710@gmail.com',
